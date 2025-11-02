@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<!--  Parallel test execution -->
+<suite parallel = "tests" name="Suite">
+
+<listeners>
+<listener class-name ="rahulshettydesignacademy.TestComponents.Listners">
+
+
+</listener>
+</listeners>
+<!-- thread-count="5" allows to run 5 tests in parallel   -->
+  <test thread-count="5" name="Submit Order Test">
+  
+    <classes>
+    
+   <class name="rahulshettydesignacademy.tests.SubmitorderTest"/>
+    
+  <class name="rahulshettydesignacademy.tests.ErrorValidationTest"/>  
+    
+        </classes>
+    
+  </test> <!-- Test -->
+  
+  
+  
+</suite> <!-- Suite -->
